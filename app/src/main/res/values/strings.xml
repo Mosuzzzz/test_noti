@@ -1,0 +1,10 @@
+<resources>
+    <string name="app_name">test_notification</string>
+    <string name="status_enabled">Notification access: ENABLED</string>
+    <string name="status_disabled">Notification access: DISABLED — tap Grant access</string>
+    <string name="grant_access">Grant access</string>
+    <string name="manage_access">Manage access</string>
+    <string name="send_test">Send test</string>
+    <string name="clear">Clear</string>
+    <string name="empty">No notifications captured yet.\nNotifications from other apps will appear here.</string>
+</resources>
